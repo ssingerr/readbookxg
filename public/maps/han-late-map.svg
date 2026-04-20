@@ -1,0 +1,29 @@
+<svg width="1400" height="900" viewBox="0 0 1400 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F5E9CE"/>
+      <stop offset="1" stop-color="#EBD8B8"/>
+    </linearGradient>
+    <pattern id="grain" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="rgba(255,255,255,0)"/>
+      <circle cx="1" cy="1" r="0.6" fill="#A06C40" fill-opacity="0.08"/>
+      <circle cx="6" cy="4" r="0.5" fill="#A06C40" fill-opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <rect width="1400" height="900" fill="url(#paper)"/>
+  <rect width="1400" height="900" fill="url(#grain)"/>
+
+  <path d="M154 196C254 120 399 114 538 130C684 146 873 130 1030 172C1134 200 1240 278 1284 370C1336 480 1306 620 1180 688C1047 760 860 742 702 760C530 780 356 778 248 706C124 622 84 500 112 386C124 322 130 256 154 196Z" fill="#D9BF8E" fill-opacity="0.36" stroke="#8B5A2B" stroke-opacity="0.4" stroke-width="4"/>
+
+  <path d="M370 160C412 230 438 304 506 350C566 390 664 410 744 452C844 504 908 566 1002 610" stroke="#8B5A2B" stroke-opacity="0.28" stroke-width="6" stroke-linecap="round"/>
+  <path d="M272 500C348 466 448 450 542 470C640 488 726 544 842 576" stroke="#8B5A2B" stroke-opacity="0.22" stroke-width="5" stroke-linecap="round"/>
+
+  <text x="700" y="110" text-anchor="middle" fill="#6A3F1D" fill-opacity="0.9" font-size="40" font-family="serif">东汉末地图示意（可替换底图）</text>
+  <text x="700" y="150" text-anchor="middle" fill="#6A3F1D" fill-opacity="0.78" font-size="24" font-family="serif">当前为演示底图，请替换为你选定的历史地图资源</text>
+
+  <text x="460" y="250" fill="#6A3F1D" fill-opacity="0.72" font-size="24" font-family="serif">中原</text>
+  <text x="840" y="270" fill="#6A3F1D" fill-opacity="0.72" font-size="24" font-family="serif">河北</text>
+  <text x="300" y="600" fill="#6A3F1D" fill-opacity="0.72" font-size="24" font-family="serif">荆豫</text>
+  <text x="980" y="560" fill="#6A3F1D" fill-opacity="0.72" font-size="24" font-family="serif">青徐</text>
+</svg>
