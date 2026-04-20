@@ -127,9 +127,7 @@ export function MapView({
           );
         })}
         {selectedQuote && <div className="map-quote-banner">{selectedQuote}</div>}
-        <div className="map-legend">
-          已支持图片底图：优先读取 `public/maps/han-late-map.png`，不存在则回退到 SVG 演示图。
-        </div>
+
       </div>
     </section>
   );
