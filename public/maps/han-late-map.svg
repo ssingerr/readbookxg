@@ -19,8 +19,8 @@
   <path d="M370 160C412 230 438 304 506 350C566 390 664 410 744 452C844 504 908 566 1002 610" stroke="#8B5A2B" stroke-opacity="0.28" stroke-width="6" stroke-linecap="round"/>
   <path d="M272 500C348 466 448 450 542 470C640 488 726 544 842 576" stroke="#8B5A2B" stroke-opacity="0.22" stroke-width="5" stroke-linecap="round"/>
 
-  <text x="700" y="110" text-anchor="middle" fill="#6A3F1D" fill-opacity="0.9" font-size="40" font-family="serif">东汉末地图示意（可替换底图）</text>
-  <text x="700" y="150" text-anchor="middle" fill="#6A3F1D" fill-opacity="0.78" font-size="24" font-family="serif">当前为演示底图，请替换为你选定的历史地图资源</text>
+  <text x="700" y="110" text-anchor="middle" fill="#6A3F1D" fill-opacity="0.9" font-size="40" font-family="serif">东汉末地图示意</text>
+  <text x="700" y="150" text-anchor="middle" fill="#6A3F1D" fill-opacity="0.78" font-size="24" font-family="serif"></text>
 
   <text x="460" y="250" fill="#6A3F1D" fill-opacity="0.72" font-size="24" font-family="serif">中原</text>
   <text x="840" y="270" fill="#6A3F1D" fill-opacity="0.72" font-size="24" font-family="serif">河北</text>

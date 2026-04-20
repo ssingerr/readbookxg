@@ -21,6 +21,7 @@ export type RouteEvent = {
   locationId: string;
   year: string;
   title: string;
+  mapQuote: string;
   summary: string;
   importance: string;
   relatedPeople: string[];

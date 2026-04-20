@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "三国行迹：袁绍篇",
-  description: "袁绍行迹地图与历史问答 Demo"
+  description: "袁绍行迹地图与历史问答"
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
